@@ -54,4 +54,11 @@ Best practise for this is to use multiple lines to comment a todo:
 #  Add parameter consistency checks ...
 ````
 
+# Issues
+
+If you have found an issue, feel free to report it [here](https://github.com/NimbleBeasts/NbGodotProjectManagement/issues).
+
+# Contribution
+
+If you dig into the code, you will notice that this plugin was created during a game jam. So if you have any contributions to make, feel free to do so. At best, you can join our Discord before you start coding or triggering a pull request.
 
